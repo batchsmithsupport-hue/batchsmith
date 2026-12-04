@@ -1,32 +1,68 @@
 # Batchsmith
 
-Edit, check and run Windows batch files (.bat and .cmd) in JetBrains IDEs.
+Edit, check, run and debug Windows batch files (.bat and .cmd) in IntelliJ IDEA, PyCharm, WebStorm and other JetBrains IDEs.
 
-This page holds documentation and the issue list. The plugin itself is installed from JetBrains Marketplace.
+Install it from [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36485-batchsmith-batch--cmd). This page holds documentation and the issue list.
+
+![Stopped at a breakpoint in a batch script, with the variables that changed marked](docs/1-debugger.png)
+
+## Free and Pro
+
+Everything for editing, checking and running scripts is free and stays free. Batchsmith Pro adds a step debugger and "Show what cmd.exe runs", with a free trial.
+
+| | Free | Pro |
+|---|---|---|
+| Highlighting, completion, navigation, rename, Reformat Code | Yes | Yes |
+| 17 checks, 11 of them with quick fixes | Yes | Yes |
+| Run configurations | Yes | Yes |
+| Step debugger: breakpoints, stepping, variables, `%1` to `%9`, ERRORLEVEL, call stack | | Yes |
+| Show what cmd.exe runs: a line with `%VAR%`, `%~dp0` and `!VAR!` filled in | | Yes |
 
 ## What it checks
 
+Each check was compared with the real behavior of cmd.exe on Windows 11. Warnings stay quiet on code that works: in a test set of 545 real scripts from Visual Studio, conda, npm and Java tools, 511 got no warning at all.
+
+![Warnings in a script and the Problems view](docs/2-checks.png)
+
 | Mistake | Example | Why it matters |
 |---|---|---|
+| Text cmd.exe reads in another code page | a UTF-8 file with `cd "C:\Café"` | cmd.exe looks for `C:\Caf├⌐` on a code page 437 PC |
+| Script started without `call` | `npm install`, then `echo done` | The second line never runs |
+| Code runs on into a subroutine | no `goto :eof` before `:sub` | The subroutine runs again without its arguments |
 | Variable read too early in a block | `if 1==1 ( set V=new & echo %V% )` | cmd.exe replaces `%V%` before the block runs, so the old value is used |
 | `%ERRORLEVEL%` in a block | `( pip install x`, then `if %ERRORLEVEL% neq 0 exit 1 )` | A failure is not noticed |
 | Space before `=` | `set NAME = value` | Creates a variable named `NAME ` with a space |
 | `else` on its own line | `)` then `else (` | cmd.exe runs `else` as a command |
 | `)` in text inside a block | `echo done (ok)` | Ends the block early |
-| `::` comment before `)` | | Syntax error |
+| `::` comment that breaks a block | `::` before `)` | Syntax error |
 | Single `%` in a loop | `for %i in (1 2) do echo %i` | Works only when typed at the prompt |
 | Indented command after `^` | `ver && ^` then `  dir` | The space becomes part of the command name |
 | Missing label | `goto nowhere` | The script stops |
-| LF line endings | | cmd.exe can miss a label, depending on its position |
-| Byte order mark | | The first line fails |
+| Duplicate label | two `:retry` labels | `goto` searches down from the current line, so which one runs depends on where the jump is |
+| Label nothing jumps to | `:old_step` with no `goto` or `call` | Usually left over from an edit |
+| Unquoted variable in `if` | `if %NAME%==x` | Fails when the variable is empty or has spaces |
+| `!VAR!` without delayed expansion | `echo !ERRORLEVEL!` without `setlocal EnableDelayedExpansion` | Prints the text `!ERRORLEVEL!` |
+| LF line endings and byte order marks | files saved by other tools | cmd.exe can miss a label, or the first line fails |
+
+![Alt+Enter on text that cmd.exe would read in another code page](docs/3-codepage.png)
+
+## Show what cmd.exe runs
+
+![A tar command shown with every variable filled in](docs/4-preview.png)
+
+## Run
+
+Run a script from the gutter, type answers for `set /p` and `pause` in the Run window, and click file paths in the output to open them.
+
+![The Run window with clickable paths and the exit code](docs/5-run.png)
 
 ## Report a problem
 
-Please include your IDE version, the smallest script that shows the problem, and what you expected.
+[Open an issue](https://github.com/batchsmithsupport-hue/batchsmith/issues) with your IDE version, the smallest script that shows the problem, and what you expected. You can also write to batchsmith.support@gmail.com.
 
 ## Privacy
 
-Batchsmith works offline. It collects no personal data, sends no statistics and makes no network connections.
+Batchsmith works offline. It collects no personal data, sends no statistics and makes no network connections of its own. A Pro licence is checked by the IDE's own JetBrains licensing.
 
 ## License
 
