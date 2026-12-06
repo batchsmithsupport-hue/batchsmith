@@ -1,17 +1,20 @@
 # Batchsmith End User License Agreement
 
-Effective date: 2026-11-25
+Effective date: 2026-12-05
 
 1. **Parties.** This agreement is between you and Terene Lee ("we"). It covers the Batchsmith plug-in for JetBrains IDEs (the "Software"). We are the licensor of the Software. JetBrains s.r.o. and its affiliates ("JetBrains") are not a party to this agreement. By installing the Software you accept this agreement.
-2. **License.** We grant you a free, perpetual, worldwide, non-exclusive, non-transferable license to install and use the Software for personal and commercial work, subject to this agreement.
-3. **Limits.** You may not sell, rent, sublicense or redistribute the Software, or present it as your own work. You may not modify or reverse engineer it except where the law allows this despite any limit.
-4. **Ownership.** The Software is licensed, not sold. We keep all rights in it that this agreement does not grant.
-5. **Your files.** Scripts you write or run with the Software stay yours. The Software runs scripts on your computer when you ask it to. You are responsible for the scripts you run.
-6. **Data.** The Software collects no personal data, sends no statistics and makes no network connections.
-7. **Updates.** We may release updates and may stop offering the Software. A later version may have different terms; those apply only if you install that version.
-8. **No warranty.** THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT, TO THE EXTENT THE LAW ALLOWS. Checks and fixes can be wrong; review changes before you rely on them.
-9. **Limit of liability.** TO THE EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGE, LOST DATA OR LOST PROFIT ARISING FROM THE SOFTWARE, AND OUR TOTAL LIABILITY IS LIMITED TO THE AMOUNT YOU PAID FOR THE SOFTWARE.
-10. **JetBrains.** AS JETBRAINS IS NOT A PARTY TO THIS AGREEMENT, JETBRAINS HAS NO LIABILITY TO YOU ARISING FROM THIS AGREEMENT OR THE SOFTWARE, AND ANY SUCH LIABILITY IS EXCLUDED IN FULL.
-11. **End.** This license ends if you break these terms. You may end it at any time by uninstalling the Software.
-12. **Consumer rights.** Nothing here limits rights you have by law as a consumer.
-13. **Contact.** batchsmith.support@gmail.com
+2. **Free and Pro features.** Most of the Software is free. Some features, named "Pro" in the Software and on its JetBrains Marketplace page, work only during a free trial or with a paid subscription (a "Pro license"). A "Confirmation" is the email or JetBrains Account record from JetBrains that shows your Pro license and its limits.
+3. **License to the free features.** We grant you a free, perpetual, worldwide, non-exclusive, non-transferable license to install and use the free features of the Software for personal and commercial work, subject to this agreement.
+4. **License to the Pro features.** During a trial, and for each period your Pro license is paid, we grant you a worldwide, non-exclusive, non-transferable license to use the Pro features, within the limits in your Confirmation (for example, personal or organizational use and the number of users). The license includes updates released during that time. When the trial or subscription ends without renewal, the Pro features stop working and the free features stay available. If your Confirmation grants a fallback license, its terms in the Confirmation apply.
+5. **Purchases.** JetBrains sells Pro licenses for us as a reseller. Prices, payment, renewal, cancellation and refunds are handled by JetBrains under the JetBrains Marketplace terms and your Confirmation. We do not process payments or keep payment details.
+6. **Limits.** You may not sell, rent, sublicense or redistribute the Software, or present it as your own work. You may not modify, decompile or reverse engineer it, or disable or work around its license check, except where the law allows this despite any limit.
+7. **Ownership.** The Software is licensed, not sold. We and our licensors keep all rights in it that this agreement does not grant.
+8. **Your files.** Scripts you write or run with the Software stay yours. The Software runs scripts on your computer when you ask it to. You are responsible for the scripts you run.
+9. **Data.** The Software collects no personal data, sends no statistics and makes no network connections of its own. A Pro license is checked by the IDE's own JetBrains licensing; JetBrains handles that data under its own privacy policy.
+10. **Updates.** We may release updates, change or remove features, and stop offering the Software. A later version may have different terms; those apply only if you install that version.
+11. **No warranty.** THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT, TO THE EXTENT THE LAW ALLOWS. WE DO NOT WARRANT THAT THE SOFTWARE IS ACCURATE, UNINTERRUPTED OR FREE OF ERRORS. Checks, fixes and the debugger can be wrong; review changes before you rely on them.
+12. **Limit of liability.** TO THE EXTENT THE LAW ALLOWS, WE ARE NOT LIABLE FOR INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGE, LOST DATA OR LOST PROFIT ARISING FROM THE SOFTWARE, AND OUR TOTAL LIABILITY ARISING FROM THIS AGREEMENT OR THE SOFTWARE IS LIMITED TO THE FEES YOU PAID FOR THE SOFTWARE THROUGH JETBRAINS MARKETPLACE IN THE THREE MONTHS BEFORE THE CLAIM.
+13. **JetBrains.** AS JETBRAINS IS NOT A PARTY TO THIS AGREEMENT, JETBRAINS HAS NO LIABILITY TO YOU ARISING FROM THIS AGREEMENT OR THE SOFTWARE, AND ANY SUCH LIABILITY IS EXCLUDED IN FULL.
+14. **End.** This license ends if you break these terms. You may end it at any time by uninstalling the Software. Ending this license does not by itself give a refund; refunds follow section 5.
+15. **Consumer rights.** Nothing here limits rights you have by law as a consumer.
+16. **Contact.** batchsmith.support@gmail.com
